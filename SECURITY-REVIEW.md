@@ -6,13 +6,13 @@
 **Result:** **WARNING**
 
 The current project files, reachable Git history, and GitHub repository scan found
-no exposed credentials. The warning is for a Groq credential previously shared
-outside the repository: its provider-side revocation status could not be
-verified. Treat it as compromised until revoked.
+no exposed credentials. The warning is for Groq credentials shared outside the
+repository: their provider-side revocation status could not be verified. Treat
+them as compromised until revoked.
 
 | # | Severity | File | Lines | Vulnerability | Confidence |
 |---|----------|------|-------|---------------|------------|
-| 1 | 🟠 HIGH | External credential (not in repository) | N/A | Previously shared Groq credential; provider-side revocation is unverified. No copy was found in current files, reachable history, or GitHub. | 9/10 |
+| 1 | 🟠 HIGH | External credentials (not in repository) | N/A | Groq credentials shared in conversation; provider-side revocation is unverified. No copy was found in current files, reachable history, or GitHub. | 9/10 |
 
 ## Audit findings
 
@@ -66,10 +66,12 @@ environment in `agent/llm_handler.py`. No hardcoded Groq credential was found.
 
 ## Required follow-up
 
-Revoke the previously shared Groq credential in the Groq dashboard. If Groq is
-still needed, issue a replacement and store it only in the local, ignored
-`.env` file. Do not commit or publish it. Provider-side revocation was not
-verified as part of this repository audit.
+Two Groq credentials were shared in conversation, one before and one after the
+initial audit. Neither was found in the repository or saved project files.
+Revoke both in the Groq dashboard. If Groq is still needed, issue a new
+replacement and store it only in the local, ignored `.env` file. Do not commit
+or publish it. Provider-side revocation was not verified as part of this
+repository audit.
 
 ## Scope and limitations
 
