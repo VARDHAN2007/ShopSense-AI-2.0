@@ -68,10 +68,12 @@ environment in `agent/llm_handler.py`. No hardcoded Groq credential was found.
 
 Two Groq credentials were shared in conversation, one before and one after the
 initial audit. Neither was found in the repository or saved project files.
-Revoke both in the Groq dashboard. If Groq is still needed, issue a new
-replacement and store it only in the local, ignored `.env` file. Do not commit
-or publish it. Provider-side revocation was not verified as part of this
-repository audit.
+At the time of the audit, provider-side revocation was not verified. On
+2026-11-27, the owner reported revoking both credentials and generating a new
+one. This report is an owner attestation; revocation was not independently
+verified. The replacement credential was not provided to or stored in this
+repository. If needed, store it only in the local, ignored `.env` file. Do not
+commit or publish it.
 
 ## Scope and limitations
 
