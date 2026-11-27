@@ -1,0 +1,10 @@
+streamlit>=1.33.0
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.1
+sentence-transformers>=2.6.0
+faiss-cpu>=1.8.0
+langchain-core>=0.2.0
+langchain-groq>=0.1.5
+langchain-openai>=0.1.7
+langchain-huggingface>=0.0.3

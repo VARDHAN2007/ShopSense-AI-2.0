@@ -1,0 +1,65 @@
+/* Modern styling for the AI Product Recommendation Agent */
+:root {
+  --card-bg: #ffffff;
+  --soft-bg: #f6f8fb;
+  --border: #e6e9ef;
+  --primary: #4f46e5;
+  --text-muted: #5f6b7a;
+}
+
+.block-container {
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+}
+
+.hero {
+  background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 100%);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.product-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+.product-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 0.15rem;
+}
+
+.product-meta {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #3730a3;
+  font-size: 0.8rem;
+  margin-right: 0.35rem;
+}
+
+.small-note {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.section-title {
+  margin-top: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.stChatMessage {
+  border-radius: 12px;
+}
